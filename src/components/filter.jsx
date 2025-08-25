@@ -70,7 +70,7 @@ function Filter({ setFilter }) {
           step={1000}
           min={10000}
           max={200000}
-          values={values} // make sure you initialize useState([10000, 80000])
+          values={values} // initialize with useState([10000, 80000])
           onChange={(vals) => setValues(vals)}
           renderTrack={({ props, children }) => (
             <div
@@ -78,13 +78,13 @@ function Filter({ setFilter }) {
               className="h-1 w-full rounded"
               style={{
                 background: `linear-gradient(to right, #d1d5db ${
-                  ((values[0] - 10000) / (120000 - 10000)) * 100
+                  ((values[0] - 10000) / (200000 - 10000)) * 100
                 }%, #000 ${
-                  ((values[0] - 10000) / (120000 - 10000)) * 100
+                  ((values[0] - 10000) / (200000 - 10000)) * 100
                 }%, #000 ${
-                  ((values[1] - 10000) / (120000 - 10000)) * 100
+                  ((values[1] - 10000) / (200000 - 10000)) * 100
                 }%, #d1d5db ${
-                  ((values[1] - 10000) / (120000 - 10000)) * 100
+                  ((values[1] - 10000) / (200000 - 10000)) * 100
                 }%)`,
               }}
             >
