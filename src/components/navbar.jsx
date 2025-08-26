@@ -25,12 +25,7 @@ function Navbar({ setOpen }) {
           onClick={() => setOpen(true)}
           className="relative group w-28 sm:w-32 cursor-pointer bg-gradient-to-b from-[#A128FF] to-[#6100AD] text-white px-4 py-2 rounded-2xl shadow-lg hover:scale-110 transition-transform overflow-hidden"
         >
-          <span className="block transition-transform duration-300 group-hover:-translate-y-full">
-            Create Job
-          </span>
-          <span className="block absolute inset-0 flex items-center justify-center transition-transform duration-300 translate-y-full group-hover:translate-y-0">
-            Login
-          </span>
+          Create Job
         </button>
       </div>
 
